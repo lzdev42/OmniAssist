@@ -30,22 +30,6 @@
 | :---: | :---: | :---: | :---: |
 | *Coming Soon* | *Coming Soon* | *Coming Soon* | *Coming Soon* |
 
-## 🎯 Roadmap
-
-*   [ ] **Phase 1: Core Functionality**
-    *   [ ] Basic chat UI.
-    *   [ ] Integrate `llama.cpp` and implement the native bridge.
-    *   [ ] Basic model loading and text generation.
-*   [ ] **Phase 2: Platform Expansion**
-    *   [ ] Finalize Android & iOS builds.
-    *   [ ] Implement automatic hardware backend detection.
-*   [ ] **Phase 3: Feature Enrichment**
-    *   [ ] UI for model management.
-    *   [ ] Conversation history.
-    *   [ ] Settings panel for model parameters.
-*   [ ] **Phase 4: Advanced Features**
-    *   [ ] Support for vision models (LLaVA).
-    *   [ ] RAG (Retrieval-Augmented Generation) integration.
 
 ## 🛠️ Development Environment
 
@@ -88,22 +72,6 @@ This project is licensed under the **[MIT License](LICENSE)**.
 | :---: | :---: | :---: | :---: |
 | *敬请期待* | *敬请期待* | *敬请期待* | *敬请期待* |
 
-## 🎯 发展路线图
-
-*   [ ] **第一阶段: 核心功能**
-    *   [ ] 基础聊天界面。
-    *   [ ] 集成 `llama.cpp` 并实现原生桥接。
-    *   [ ] 实现模型加载和文本生成。
-*   [ ] **第二阶段: 平台扩展**
-    *   [ ] 完成 Android 和 iOS 构建。
-    *   [ ] 实现硬件后端自动检测。
-*   [ ] **第三阶段: 功能丰富化**
-    *   [ ] 模型管理 UI。
-    *   [ ] 对话历史记录。
-    *   [ ] 模型参数设置面板。
-*   [ ] **第四阶段: 高级功能**
-    *   [ ] 支持视觉模型 (LLaVA)。
-    *   [ ] 集成 RAG (检索增强生成)。
 
 ## 🛠️ 开发环境
 
