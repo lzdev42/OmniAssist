@@ -1,16 +1,28 @@
-# Compiled class file
+# =================================================================
+#  通用规则 (General Rules)
+# =================================================================
+# 编译后的文件
 *.class
 
-# Log file
+# 日志文件
 *.log
 
-# BlueJ files
-*.ctxt
+# 虚拟机崩溃日志 (Java HotSpot)
+hs_err_pid*
+replay_pid*
 
-# Mobile Tools for Java (J2ME)
+# BlueJ 和 J2ME 文件 (来自您的原始文件)
+*.ctxt
 .mtj.tmp/
 
-# Package Files #
+# macOS 系统文件
+.DS_Store
+
+
+# =================================================================
+#  包文件和压缩文件 (Packages & Archives)
+# =================================================================
+# 忽略各种打包和压缩文件
 *.jar
 *.war
 *.nar
@@ -19,9 +31,83 @@
 *.tar.gz
 *.rar
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
-hs_err_pid*
-replay_pid*
+# !!! 重要例外: 不要忽略 Gradle Wrapper 的核心 JAR 文件 !!!
+# 这个文件必须被提交，以保证构建环境的一致性。
+!gradle/wrapper/gradle-wrapper.jar
 
-# Kotlin Gradle plugin data, see https://kotlinlang.org/docs/whatsnew20.html#new-directory-for-kotlin-data-in-gradle-projects
+
+# =================================================================
+#  构建系统 - Gradle (Build System - Gradle)
+# =================================================================
+# Gradle 的本地缓存、日志和守护进程信息
+.gradle/
+
+# 所有模块的构建输出目录 (这是最重要的忽略规则之一)
+build/
+
+# Gradle 插件生成的目录
 .kotlin/
+
+# 本地配置文件 (通常包含 SDK 路径或不应提交的 API 密钥)
+local.properties
+
+
+# =================================================================
+#  IDE 配置 (IntelliJ / Android Studio / Fleet)
+# =================================================================
+# IDE 的项目级配置 (包含大量本地和用户特定的设置)
+.idea/
+
+# 模块配置文件 (由 Gradle 自动生成和管理)
+*.iml
+*.ipr
+*.iws
+
+# Android Studio 特有
+# 性能分析和调试文件
+captures/
+# NDK 构建的中间文件
+.externalNativeBuild/
+
+
+# =================================================================
+#  平台特定文件 (Platform Specific)
+# =================================================================
+
+# --- Android ---
+# 大部分已被 Gradle 和 IDE 规则覆盖。
+
+# --- iOS & Xcode ---
+# Compose Multiplatform 生成的 iOS 项目位于 'iosApp' 或类似目录中。
+# Xcode 项目中的用户特定设置
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+
+# Xcode 的构建产物目录
+DerivedData/
+
+# Xcode 生成的头文件映射
+*.hmap
+
+# 最终打包的 iOS 应用文件
+*.ipa
+
+# CocoaPods 依赖目录 (如果使用)
+Pods/
+Podfile.lock
+
+# --- Desktop ---
+# 桌面应用的打包产物 (如 .dmg, .msi, .deb) 会在 'build/' 目录下生成，
+# 已被上面的 'build/' 规则覆盖。
+
+
+# =================================================================
+#  敏感信息 (Sensitive Information)
+# =================================================================
+# 应用签名的密钥库文件，绝不能上传到版本库
+*.jks
+*.keystore
+
+# 包含签名密钥或密码的属性文件
+*signing.properties
+*keystore.properties
